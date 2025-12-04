@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Texas Hold'em",
+  "description": "A single-player 6-max Texas Hold'em Poker game against 5 AI opponents powered by Google Gemini. Features real-time betting logic, hand evaluation, and a polished UI.",
+  "requestFramePermissions": []
+}
